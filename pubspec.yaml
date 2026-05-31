@@ -1,0 +1,47 @@
+name: safeguard
+description: "SafeGuard - Your Safety, Our Priority. Community emergency response app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Firebase core
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.3
+
+  # Location
+  geolocator: ^13.0.1
+  permission_handler: ^11.3.1
+
+  # Media capture / upload
+  image_picker: ^1.1.2
+
+  # Evidence integrity
+  crypto: ^3.0.5
+
+  # Phone dialing for emergency directory
+  url_launcher: ^6.3.1
+
+  # Utilities
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
