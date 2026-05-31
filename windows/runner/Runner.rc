@@ -90,12 +90,21 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
+<<<<<<< HEAD
             VALUE "FileDescription", "safeguard" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "safeguard" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
             VALUE "OriginalFilename", "safeguard.exe" "\0"
             VALUE "ProductName", "safeguard" "\0"
+=======
+            VALUE "FileDescription", "safe_reach" "\0"
+            VALUE "FileVersion", VERSION_AS_STRING "\0"
+            VALUE "InternalName", "safe_reach" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
+            VALUE "OriginalFilename", "safe_reach.exe" "\0"
+            VALUE "ProductName", "safe_reach" "\0"
+>>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END
