@@ -1,16 +1,11 @@
 {
-<<<<<<< HEAD
     "name": "safeguard",
     "short_name": "safeguard",
-=======
-    "name": "safe_reach",
-    "short_name": "safe_reach",
->>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "SafeGuard - Your Safety, Our Priority. Community emergency response app.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

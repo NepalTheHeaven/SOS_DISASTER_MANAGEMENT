@@ -3,7 +3,6 @@
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
-<<<<<<< HEAD
   cloud_firestore
   file_selector_windows
   firebase_auth
@@ -12,8 +11,6 @@ list(APPEND FLUTTER_PLUGIN_LIST
   geolocator_windows
   permission_handler_windows
   url_launcher_windows
-=======
->>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST

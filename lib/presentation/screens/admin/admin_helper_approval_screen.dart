@@ -29,7 +29,7 @@ class AdminHelperApprovalScreen extends ConsumerWidget {
             ],
           ),
         ),
-        body: SafeArea(
+        body: const SafeArea(
           child: TabBarView(
             children: [
               _ApplicationList(status: ApplicationStatus.pending),

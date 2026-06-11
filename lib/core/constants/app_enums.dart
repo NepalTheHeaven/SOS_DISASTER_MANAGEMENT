@@ -1,5 +1,6 @@
 /// App-wide enums. Each enum serializes to/from the exact string stored
 /// in Firestore, keeping the database schema stable and type-safe in Dart.
+library;
 
 enum UserRole {
   citizen,

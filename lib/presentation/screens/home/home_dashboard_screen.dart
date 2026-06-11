@@ -75,16 +75,16 @@ class HomeDashboardScreen extends ConsumerWidget {
               borderRadius: BorderRadius.circular(12),
               border: Border.all(color: AppColors.divider),
             ),
-            child: Row(
+            child: const Row(
               children: [
-                const Icon(Icons.location_on_outlined,
+                Icon(Icons.location_on_outlined,
                     color: AppColors.primary),
-                const SizedBox(width: 10),
-                const Expanded(
+                SizedBox(width: 10),
+                Expanded(
                   child: Text('Sharing your live location',
                       style: TextStyle(fontWeight: FontWeight.w500)),
                 ),
-                const StatusChip(label: 'Live', color: AppColors.success),
+                StatusChip(label: 'Live', color: AppColors.success),
               ],
             ),
           ),
@@ -100,9 +100,9 @@ class HomeDashboardScreen extends ConsumerWidget {
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  Column(
+                  const Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
-                    children: const [
+                    children: [
                       Text('Emergency SOS',
                           style: TextStyle(
                               color: Colors.white,

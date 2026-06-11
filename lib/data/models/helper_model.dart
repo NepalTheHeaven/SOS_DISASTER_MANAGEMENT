@@ -1,5 +1,3 @@
-import 'package:cloud_firestore/cloud_firestore.dart';
-
 import 'geo_location.dart';
 
 /// Maps to: helpers/{helperId}  (Module 11 - Nearby Helper Service)

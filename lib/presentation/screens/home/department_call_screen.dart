@@ -51,9 +51,9 @@ class DepartmentCallScreen extends StatelessWidget {
                   style: TextStyle(
                       fontSize: 18, fontWeight: FontWeight.w600)),
               const SizedBox(height: 40),
-              Row(
+              const Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                children: const [
+                children: [
                   _CallControl(icon: Icons.volume_up_outlined, label: 'Speaker'),
                   _CallControl(icon: Icons.mic_off_outlined, label: 'Mute'),
                   _CallControl(icon: Icons.dialpad_outlined, label: 'Keypad'),

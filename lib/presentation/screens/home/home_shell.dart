@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/constants/app_colors.dart';
-import '../../../core/constants/app_enums.dart';
 import '../../../core/routing/routes.dart';
 import '../cases/my_cases_screen.dart';
 import '../profile/profile_screen.dart';
