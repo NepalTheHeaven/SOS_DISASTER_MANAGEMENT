@@ -15,7 +15,11 @@
                   <BuildableReference
                      BuildableIdentifier = "primary"
                      BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
+                     BuildableName = "safeguard.app"
+=======
                      BuildableName = "safe_reach.app"
+>>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9
                      BlueprintName = "Runner"
                      ReferencedContainer = "container:Runner.xcodeproj">
                   </BuildableReference>
@@ -33,7 +37,11 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
+               BuildableName = "safeguard.app"
+=======
                BuildableName = "safe_reach.app"
+>>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9
                BlueprintName = "Runner"
                ReferencedContainer = "container:Runner.xcodeproj">
             </BuildableReference>
@@ -49,7 +57,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
+            BuildableName = "safeguard.app"
+=======
             BuildableName = "safe_reach.app"
+>>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -84,7 +96,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
+            BuildableName = "safeguard.app"
+=======
             BuildableName = "safe_reach.app"
+>>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -101,7 +117,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
+            BuildableName = "safeguard.app"
+=======
             BuildableName = "safe_reach.app"
+>>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>

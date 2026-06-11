@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
+        android:label="safeguard"
+=======
         android:label="safe_reach"
+>>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

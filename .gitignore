@@ -43,3 +43,10 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+<<<<<<< HEAD
+=======
+# Ignore auto-generated platform plugin files
+linux/flutter/
+macos/Flutter/
+windows/flutter/
+>>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9

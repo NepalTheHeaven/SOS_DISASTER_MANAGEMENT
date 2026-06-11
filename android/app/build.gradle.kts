@@ -5,7 +5,11 @@ plugins {
 }
 
 android {
+<<<<<<< HEAD
+    namespace = "com.example.safeguard"
+=======
     namespace = "com.example.safe_reach"
+>>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -16,7 +20,11 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+<<<<<<< HEAD
+        applicationId = "com.example.safeguard"
+=======
         applicationId = "com.example.safe_reach"
+>>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
