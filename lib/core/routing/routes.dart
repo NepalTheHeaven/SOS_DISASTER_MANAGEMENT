@@ -35,4 +35,11 @@ class Routes {
 
   // Helper
   static const String helperProfile = '/helper-profile';
+  static const String helperIncomingSos = '/helper-incoming-sos';
+
+  // Department call
+  static const String departmentCall = '/department-call';
+
+  // Evidence
+  static const String evidenceUpload = '/evidence-upload';
 }

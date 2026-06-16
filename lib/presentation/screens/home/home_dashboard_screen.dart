@@ -58,7 +58,7 @@ class HomeDashboardScreen extends ConsumerWidget {
               Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('Hello, ${profile?.fullName.split(' ').first ?? 'there'} 👋',
+                  Text('Hello, ${profile?.fullName.split(' ').first ?? 'there'} ',
                       style: const TextStyle(
                           fontSize: 18, fontWeight: FontWeight.bold)),
                   if (profile?.isVerified ?? false)
@@ -92,6 +92,7 @@ class HomeDashboardScreen extends ConsumerWidget {
           GestureDetector(
             onLongPress: () => _raiseSos(context, ref),
             child: Container(
+            height: 400,
               padding: const EdgeInsets.all(20),
               decoration: BoxDecoration(
                 color: AppColors.primary,

@@ -17,7 +17,7 @@ class SafeGuardApp extends ConsumerWidget {
       title: 'SafeGuard',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
-      initialRoute: Routes.splash,
+      initialRoute: Routes.home,
       onGenerateRoute: AppRouter.onGenerateRoute,
     );
   }

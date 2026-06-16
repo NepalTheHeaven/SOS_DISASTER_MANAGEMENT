@@ -22,42 +22,47 @@ class RoleSelectionScreen extends ConsumerWidget {
 
     return Scaffold(
       body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Column(
-            children: [
-              const SizedBox(height: 60),
-              const Text(
-                'How would you\nlike to continue?',
-                textAlign: TextAlign.center,
-                style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 420),
+            child: Padding(
+              padding: const EdgeInsets.all(24),
+              child: Column(
+                children: [
+                  const SizedBox(height: 60),
+                  const Text(
+                    'How would you\nlike to continue?',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
+                  ),
+                  const SizedBox(height: 48),
+                  _OptionCard(
+                    filled: true,
+                    icon: Icons.person_outline,
+                    title: 'Continue as Guest',
+                    subtitle: 'Press SOS without login',
+                    onTap: loading ? null : () => _continueAsGuest(context, ref),
+                  ),
+                  const SizedBox(height: 16),
+                  _OptionCard(
+                    filled: false,
+                    icon: Icons.login,
+                    title: 'Login / Sign Up',
+                    subtitle: 'Access all features',
+                    onTap: () => Navigator.of(context).pushNamed(Routes.login),
+                  ),
+                  const Spacer(),
+                  const Icon(Icons.location_on_outlined,
+                      color: AppColors.textTertiary),
+                  const SizedBox(height: 8),
+                  const Text(
+                    'Your safety is our priority',
+                    style: TextStyle(color: AppColors.textTertiary, fontSize: 13),
+                  ),
+                  const SizedBox(height: 16),
+                ],
               ),
-              const SizedBox(height: 48),
-              _OptionCard(
-                filled: true,
-                icon: Icons.person_outline,
-                title: 'Continue as Guest',
-                subtitle: 'Press SOS without login',
-                onTap: loading ? null : () => _continueAsGuest(context, ref),
-              ),
-              const SizedBox(height: 16),
-              _OptionCard(
-                filled: false,
-                icon: Icons.login,
-                title: 'Login / Sign Up',
-                subtitle: 'Access all features',
-                onTap: () => Navigator.of(context).pushNamed(Routes.login),
-              ),
-              const Spacer(),
-              const Icon(Icons.location_on_outlined,
-                  color: AppColors.textTertiary),
-              const SizedBox(height: 8),
-              const Text(
-                'Your safety is our priority',
-                style: TextStyle(color: AppColors.textTertiary, fontSize: 13),
-              ),
-              const SizedBox(height: 16),
-            ],
+            ),
           ),
         ),
       ),

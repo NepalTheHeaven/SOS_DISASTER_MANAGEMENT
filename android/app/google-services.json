@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "939642648855",
+    "project_id": "sos-app-3bf3d",
+    "storage_bucket": "sos-app-3bf3d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939642648855:android:1f1f598494c2b50a2f9f52",
+        "android_client_info": {
+          "package_name": "com.example.safeguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBJnSLM3f29G3wiAdzJ9UA2NwVE7uyLkY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

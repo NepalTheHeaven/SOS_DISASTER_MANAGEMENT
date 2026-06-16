@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# SafeGuard — Flutter App (Complete)
+# SafeGuard — Flutter App
 
 > Your Safety, Our Priority — community emergency response app.
 > Full Flutter + Firebase implementation: backend spine + all 27 UI screens.
@@ -10,7 +9,7 @@
 lib/
 ├── main.dart                  Entry — Firebase init + ProviderScope (~20 lines)
 ├── app.dart                   Root MaterialApp + central router
-├── firebase_options.dart      Placeholder — run `flutterfire configure`
+├── firebase_options.dart      Run `flutterfire configure` to regenerate
 │
 ├── core/
 │   ├── constants/             colors, enums, Firestore paths
@@ -84,33 +83,39 @@ Flow: `UI → providers → repositories → services → Firebase` (one-directi
    Cloud Firestore, Storage.
 4. `flutter run`
 
+## Firestore seed data
+
+### Emergency Directory (`emergencyNumbers/pokhara`)
+```json
+{
+  "country": "Nepal",
+  "city": "Pokhara",
+  "contacts": [
+    { "label": "Police", "number": "100", "iconKey": "police" },
+    { "label": "Ambulance", "number": "102", "iconKey": "ambulance" },
+    { "label": "Fire", "number": "101", "iconKey": "fire" }
+  ]
+}
+```
+
+### Helper document (`helpers/{userId}`)
+```json
+{
+  "userId": "USER_ID",
+  "name": "Test Helper",
+  "phone": "9800000000",
+  "location": { "lat": 28.2096, "lng": 83.9856 },
+  "isAvailable": true,
+  "isPoliceVerified": true,
+  "skills": ["First Aid"],
+  "rating": 4.8,
+  "helpCount": 12
+}
+```
+
 ## Code quality
 
 - Targets Flutter 3.5+ / Dart 3.5+, Material 3.
 - No deprecated APIs: uses `withValues` (not `withOpacity`), `PopScope`
   patterns, `initialValue` on form dropdowns, `CardThemeData`.
 - `flutter_lints` enabled via `analysis_options.yaml`.
-=======
-<<<<<<< HEAD
-# safe_reach
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# SOS_DISASTER_MANAGEMENT
-SOS Disaster Management System  An emergency response and disaster management platform designed to help people quickly request assistance, share real-time alerts, and improve coordination during natural disasters and emergency situations.
->>>>>>> f19c4d3fdbab75950150ca448990942775fec86c
->>>>>>> 454822bed23cb677bcf5773bbb66efb8fde2a0e9

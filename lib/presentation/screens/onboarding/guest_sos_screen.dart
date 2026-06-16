@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/constants/app_colors.dart';
 import '../../../core/constants/app_enums.dart';
@@ -18,6 +19,27 @@ class GuestSosScreen extends ConsumerStatefulWidget {
 
 class _GuestSosScreenState extends ConsumerState<GuestSosScreen> {
   bool _sending = false;
+
+  Future<void> _shareLiveLocation() async {
+    try {
+      final loc =
+          await ref.read(locationServiceProvider).getCurrentLocation();
+      final uri = Uri.parse(
+          'https://maps.google.com/?q=${loc.latitude},${loc.longitude}');
+      if (!await launchUrl(uri, mode: LaunchMode.externalApplication)) {
+        if (mounted) {
+          ScaffoldMessenger.of(context).showSnackBar(
+            const SnackBar(content: Text('Could not open maps app.')),
+          );
+        }
+      }
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(e.toString())));
+      }
+    }
+  }
 
   Future<void> _raiseSos() async {
     setState(() => _sending = true);
@@ -95,7 +117,7 @@ class _GuestSosScreenState extends ConsumerState<GuestSosScreen> {
                   ),
                   const SizedBox(height: 10),
                   OutlinedButton.icon(
-                    onPressed: () {},
+                    onPressed: _shareLiveLocation,
                     icon: const Icon(Icons.share_location_outlined),
                     label: const Text('Share Live Location'),
                     style: OutlinedButton.styleFrom(

@@ -3,12 +3,15 @@ import 'package:flutter/material.dart';
 import '../../presentation/screens/admin/admin_dashboard_screen.dart';
 import '../../presentation/screens/admin/admin_helper_approval_screen.dart';
 import '../../presentation/screens/cases/case_details_screen.dart';
+import '../../presentation/screens/cases/evidence_upload_screen.dart';
 import '../../presentation/screens/cases/my_cases_screen.dart';
 import '../../presentation/screens/cases/report_incident_screen.dart';
 import '../../presentation/screens/helpers/helper_application_screen.dart';
+import '../../presentation/screens/helpers/helper_incoming_sos_screen.dart';
 import '../../presentation/screens/helpers/helper_profile_screen.dart';
 import '../../presentation/screens/helpers/nearby_helpers_screen.dart';
 import '../../presentation/screens/helpers/select_helpers_screen.dart';
+import '../../presentation/screens/home/department_call_screen.dart';
 import '../../presentation/screens/home/home_shell.dart';
 import '../../presentation/screens/onboarding/emergency_directory_screen.dart';
 import '../../presentation/screens/onboarding/guest_sos_screen.dart';
@@ -67,6 +70,16 @@ class AppRouter {
         page = const AdminDashboardScreen();
       case Routes.adminHelperApproval:
         page = const AdminHelperApprovalScreen();
+      case Routes.helperIncomingSos:
+        page = const HelperIncomingSosScreen();
+      case Routes.departmentCall:
+        final args = settings.arguments as Map<String, String>;
+        page = DepartmentCallScreen(
+          department: args['department'] ?? '',
+          number: args['number'] ?? '',
+        );
+      case Routes.evidenceUpload:
+        page = EvidenceUploadScreen(reportId: settings.arguments as String);
       default:
         page = const _UnknownRoute();
     }

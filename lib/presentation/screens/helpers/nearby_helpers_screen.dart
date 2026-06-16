@@ -76,7 +76,8 @@ class NearbyHelpersScreen extends ConsumerWidget {
                       final h = helpers[i];
                       return HelperCard(
                         helper: h,
-                        onTap: () {},
+                        onTap: () => Navigator.of(context)
+                            .pushNamed(Routes.helperProfile, arguments: h.helperId),
                         trailing: IconButton(
                           icon: const Icon(Icons.call,
                               color: AppColors.primary),
