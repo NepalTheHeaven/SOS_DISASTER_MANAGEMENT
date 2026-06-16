@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/constants/app_colors.dart';
 import '../../../core/constants/app_enums.dart';
@@ -104,7 +105,10 @@ class _ApplicationCard extends ConsumerWidget {
                 ),
                 if (app.policePermissionLetterUrl != null)
                   TextButton(
-                    onPressed: () {},
+                    onPressed: () => launchUrl(
+                      Uri.parse(app.policePermissionLetterUrl!),
+                      mode: LaunchMode.externalApplication,
+                    ),
                     child: const Text('View'),
                   ),
               ],

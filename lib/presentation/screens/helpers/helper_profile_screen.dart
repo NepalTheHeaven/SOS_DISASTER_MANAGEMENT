@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/constants/app_colors.dart';
 import '../../../data/models/helper_model.dart';
@@ -113,7 +114,9 @@ class HelperProfileScreen extends ConsumerWidget {
                         child: SecondaryButton(
                           label: 'Message',
                           icon: Icons.message_outlined,
-                          onPressed: () {},
+                          onPressed: () => launchUrl(
+                            Uri(scheme: 'sms', path: helper.phone),
+                          ),
                         ),
                       ),
                     ],

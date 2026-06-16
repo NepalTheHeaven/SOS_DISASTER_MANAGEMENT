@@ -82,7 +82,7 @@ class HelperRepository {
     try {
       final applicationId = _generateApplicationId();
       final path =
-          '${StoragePaths.helperDocs(uid)}/police_permission_letter.pdf';
+          '${StoragePaths.helperDocs(uid)}/police_permission_letter.jpg';
       final url = await _storage.uploadFile(policePermissionLetter, path);
 
       final model = HelperApplicationModel(
@@ -113,16 +113,39 @@ class HelperRepository {
             .toList());
   }
 
-  /// Admin approves an application and promotes the user to a helper profile.
+  /// Admin approves an application: updates status, promotes role, and
+  /// creates the helpers/{uid} document so the user appears in Nearby Helpers.
   Future<void> approveApplication(HelperApplicationModel app) async {
-    await _applications
-        .doc(app.uid)
-        .update({'status': ApplicationStatus.approved.value});
+    final batch = _firestore.batch();
 
-    await _firestore
-        .collection(FirestorePaths.users)
-        .doc(app.uid)
-        .update({'role': UserRole.helper.value});
+    batch.update(
+      _applications.doc(app.uid),
+      {'status': ApplicationStatus.approved.value},
+    );
+
+    batch.update(
+      _firestore.collection(FirestorePaths.users).doc(app.uid),
+      {'role': UserRole.helper.value},
+    );
+
+    GeoLocation fallback = const GeoLocation(latitude: 0, longitude: 0);
+    try {
+      fallback = await _location.getCurrentLocation();
+    } catch (_) {}
+
+    final helperData = HelperModel(
+      helperId: app.uid,
+      userId: app.uid,
+      name: app.fullName,
+      phone: app.phone,
+      location: fallback,
+      isAvailable: true,
+      isPoliceVerified: true,
+    ).toMap();
+
+    batch.set(_helpers.doc(app.uid), helperData);
+
+    await batch.commit();
   }
 
   Future<void> rejectApplication(String uid) {

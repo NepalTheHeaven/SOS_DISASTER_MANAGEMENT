@@ -1,13 +1,3 @@
-// GENERATED FILE - placeholder.
-//
-// Replace this entire file by running:
-//   dart pub global activate flutterfire_cli
-//   flutterfire configure
-//
-// That command links your Firebase project and fills in the real keys below.
-// The structure here matches what FlutterFire generates so the rest of the
-// app compiles against it.
-
 import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
 import 'package:flutter/foundation.dart'
     show defaultTargetPlatform, kIsWeb, TargetPlatform;
@@ -19,39 +9,31 @@ class DefaultFirebaseOptions {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        return ios;
+        throw UnsupportedError(
+          'iOS is not configured. Add GoogleService-Info.plist and run flutterfire configure.',
+        );
       default:
         throw UnsupportedError(
-          'DefaultFirebaseOptions are not configured for this platform. '
-          'Run `flutterfire configure` to generate them.',
+          'DefaultFirebaseOptions are not configured for this platform.',
         );
     }
   }
 
-  // TODO: Replace with values from `flutterfire configure`.
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'YOUR_ANDROID_API_KEY',
-    appId: 'YOUR_ANDROID_APP_ID',
-    messagingSenderId: 'YOUR_SENDER_ID',
-    projectId: 'YOUR_PROJECT_ID',
-    storageBucket: 'YOUR_PROJECT_ID.appspot.com',
+    apiKey: 'AIzaSyDBJnSLM3f29G3wiAdzJ9UA2NwVE7uyLkY',
+    appId: '1:939642648855:android:1f1f598494c2b50a2f9f52',
+    messagingSenderId: '939642648855',
+    projectId: 'sos-app-3bf3d',
+    storageBucket: 'sos-app-3bf3d.firebasestorage.app',
   );
 
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'YOUR_IOS_API_KEY',
-    appId: 'YOUR_IOS_APP_ID',
-    messagingSenderId: 'YOUR_SENDER_ID',
-    projectId: 'YOUR_PROJECT_ID',
-    storageBucket: 'YOUR_PROJECT_ID.appspot.com',
-    iosBundleId: 'com.example.safeguard',
-  );
-
+  // Web config — add if you enable Firebase Hosting / web support.
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'YOUR_WEB_API_KEY',
-    appId: 'YOUR_WEB_APP_ID',
-    messagingSenderId: 'YOUR_SENDER_ID',
-    projectId: 'YOUR_PROJECT_ID',
-    storageBucket: 'YOUR_PROJECT_ID.appspot.com',
-    authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
+    apiKey: 'AIzaSyDBJnSLM3f29G3wiAdzJ9UA2NwVE7uyLkY',
+    appId: '1:939642648855:android:1f1f598494c2b50a2f9f52',
+    messagingSenderId: '939642648855',
+    projectId: 'sos-app-3bf3d',
+    storageBucket: 'sos-app-3bf3d.firebasestorage.app',
+    authDomain: 'sos-app-3bf3d.firebaseapp.com',
   );
 }
